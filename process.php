@@ -1,6 +1,6 @@
 <?php
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
-    $name = htmlspecialchars($_POST['name']);
+    $name =$_POST['name'];
     $dob_input = $_POST['dob'];
 
     if (!empty($name) && !empty($dob_input)) {
